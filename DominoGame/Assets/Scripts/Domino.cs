@@ -32,5 +32,12 @@ public class Domino : MonoBehaviour
             yield return new WaitForSeconds(0.05f);
             nextDomino.Push();
         }
+        else
+        {
+            if (GameManager.Instance.LeftTime > 0f && GameManager.Instance.MaxTime > 0)
+            {
+                GameManager.Instance.NextLevel();
+            }
+        }
     }
 }
