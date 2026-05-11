@@ -26,8 +26,6 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        Screen.SetResolution(800, 600, false);
-
         RandomSeed = RandomSeed == 0 ? (int)System.DateTime.Now.Ticks : RandomSeed;
         Random.InitState(RandomSeed);
         NextLevel();
